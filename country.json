@@ -1,0 +1,1195 @@
+{
+  "name": "Barbados",
+  "slug": "barbados",
+  "iso2": "BB",
+  "accent": "#00267F",
+  "capital": "Bridgetown",
+  "officialName": "Barbados",
+  "tagline": "Bridgetown desks of Mia Mottley's cabinet, from Educational Transformation to the Queen Elizabeth Hospital",
+  "population": "~282,000 (2025 estimate)",
+  "departmentsOnline": 19,
+  "languages": [
+    "English"
+  ],
+  "heroVariant": "classic",
+  "valueProps": [
+    "Educational transformation is a separate ministry from training and tertiary education",
+    "The Queen Elizabeth Hospital and the Barbados Revenue Authority are the names on the forms",
+    "Eleven parishes, with Bridgetown in St. Michael, are the map"
+  ],
+  "priorityServices": [
+    "ministry-of-health-and-wellness",
+    "ministry-of-educational-transformation",
+    "ministry-of-training-and-tertiary-education",
+    "ministry-of-finance",
+    "ministry-of-the-public-service",
+    "ministry-of-transport-and-works"
+  ],
+  "nationalFocus": "Mottley cabinet in Bridgetown: educational transformation, the Queen Elizabeth Hospital, and the Barbados Revenue Authority.",
+  "geo": {
+    "levels": [
+      "Parish",
+      "District",
+      "Locality"
+    ],
+    "regions": [
+      {
+        "name": "Christ Church",
+        "districts": [
+          {
+            "name": "Oistins",
+            "areas": [
+              "Oistins",
+              "Worthing"
+            ]
+          },
+          {
+            "name": "Worthing",
+            "areas": [
+              "Worthing",
+              "Oistins"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "St. Andrew",
+        "districts": [
+          {
+            "name": "Belleplaine",
+            "areas": [
+              "Belleplaine",
+              "Greenland"
+            ]
+          },
+          {
+            "name": "Greenland",
+            "areas": [
+              "Greenland",
+              "Belleplaine"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "St. George",
+        "districts": [
+          {
+            "name": "Ellerton",
+            "areas": [
+              "Ellerton",
+              "Constant"
+            ]
+          },
+          {
+            "name": "Constant",
+            "areas": [
+              "Constant",
+              "Ellerton"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "St. James",
+        "districts": [
+          {
+            "name": "Holetown",
+            "areas": [
+              "Holetown",
+              "Paynes Bay"
+            ]
+          },
+          {
+            "name": "Paynes Bay",
+            "areas": [
+              "Paynes Bay",
+              "Holetown"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "St. John",
+        "districts": [
+          {
+            "name": "Gall Hill",
+            "areas": [
+              "Gall Hill",
+              "Society"
+            ]
+          },
+          {
+            "name": "Society",
+            "areas": [
+              "Society",
+              "Gall Hill"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "St. Joseph",
+        "districts": [
+          {
+            "name": "Bathsheba",
+            "areas": [
+              "Bathsheba",
+              "Cattlewash"
+            ]
+          },
+          {
+            "name": "Cattlewash",
+            "areas": [
+              "Cattlewash",
+              "Bathsheba"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "St. Lucy",
+        "districts": [
+          {
+            "name": "Crab Hill",
+            "areas": [
+              "Crab Hill",
+              "Checker Hall"
+            ]
+          },
+          {
+            "name": "Checker Hall",
+            "areas": [
+              "Checker Hall",
+              "Crab Hill"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "St. Michael",
+        "districts": [
+          {
+            "name": "Bridgetown",
+            "areas": [
+              "Bridgetown",
+              "Black Rock"
+            ]
+          },
+          {
+            "name": "Black Rock",
+            "areas": [
+              "Black Rock",
+              "Bridgetown"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "St. Peter",
+        "districts": [
+          {
+            "name": "Speightstown",
+            "areas": [
+              "Speightstown",
+              "Six Men's"
+            ]
+          },
+          {
+            "name": "Six Men's",
+            "areas": [
+              "Six Men's",
+              "Speightstown"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "St. Philip",
+        "districts": [
+          {
+            "name": "Six Cross Roads",
+            "areas": [
+              "Six Cross Roads",
+              "Crane"
+            ]
+          },
+          {
+            "name": "Crane",
+            "areas": [
+              "Crane",
+              "Six Cross Roads"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "St. Thomas",
+        "districts": [
+          {
+            "name": "Welchman Hall",
+            "areas": [
+              "Welchman Hall",
+              "Shop Hill"
+            ]
+          },
+          {
+            "name": "Shop Hill",
+            "areas": [
+              "Shop Hill",
+              "Welchman Hall"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "quality": {
+    "unique": true,
+    "featuresComplete": true,
+    "readmeContact": true,
+    "version": 2
+  },
+  "governmentForm": "Parliamentary republic. The president is head of state and the prime minister leads a cabinet responsible to the House of Assembly.",
+  "executive": "Verified 2 December 2026: President Jeffrey Bostic; Prime Minister Mia Mottley, who also holds finance and the public service. Deputy Prime Minister Santia Bradshaw holds transport and works. Senator Jerome Walcott holds health and wellness. Senator Chad Blackman holds educational transformation.",
+  "repoDescription": "Barbados portal for Mia Mottley's Bridgetown cabinet: educational transformation, the Queen Elizabeth Hospital, and the revenue authority. By Imran Ahmed.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Cabinet_of_Barbados",
+    "https://en.wikipedia.org/wiki/List_of_current_heads_of_state_and_government"
+  ],
+  "ministries": [
+    {
+      "slug": "ministry-of-health-and-wellness",
+      "name": "Ministry of Health and Wellness",
+      "description": "Senator Jerome Walcott holds health and wellness. The Queen Elizabeth Hospital is the public hospital this ministry answers for.",
+      "icon": "HeartPulse",
+      "accent": "#0F766E",
+      "services": [
+        {
+          "name": "Queen Elizabeth Hospital referral",
+          "description": "Queen Elizabeth Hospital referral is filed with Ministry of Health and Wellness. Senator Jerome Walcott holds health and wellness. The Queen Elizabeth Hospital is the public hospital this ministry answers for."
+        },
+        {
+          "name": "Polyclinic card",
+          "description": "Polyclinic card is filed with Ministry of Health and Wellness. Senator Jerome Walcott holds health and wellness. The Queen Elizabeth Hospital is the public hospital this ministry answers for."
+        },
+        {
+          "name": "Vaccination certificate",
+          "description": "Vaccination certificate is filed with Ministry of Health and Wellness. Senator Jerome Walcott holds health and wellness. The Queen Elizabeth Hospital is the public hospital this ministry answers for."
+        }
+      ],
+      "commonIssues": [
+        "The Barbados identification card spelling does not match the Queen Elizabeth Hospital referral file, so Ministry of Health and Wellness sends the applicant back.",
+        "Polyclinic card slots in Bridgetown fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Vaccination certificate was issued without the stamp Ministry of Health and Wellness requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original Barbados identification card. Ministry of Health and Wellness will not open a Queen Elizabeth Hospital referral file from a phone photo alone.",
+        "Keep the stamped receipt for Polyclinic card with the Barbados identification card until Ministry of Health and Wellness marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Queen Elizabeth Hospital referral",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Queen Elizabeth Hospital referral",
+              "body": "Senator Jerome Walcott holds health and wellness. The Queen Elizabeth Hospital is the public hospital this ministry answers for. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the Barbados identification card to the form",
+              "body": "The name and number on the Barbados identification card must match the Queen Elizabeth Hospital referral form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Queen Elizabeth Hospital referral receipt before you leave Bridgetown. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ],
+      "role": "health"
+    },
+    {
+      "slug": "ministry-of-educational-transformation",
+      "name": "Ministry of Educational Transformation",
+      "description": "Senator Chad Blackman holds educational transformation, the school desk in the current cabinet. Tertiary training is a different minister.",
+      "icon": "GraduationCap",
+      "accent": "#1D4ED8",
+      "services": [
+        {
+          "name": "Primary school enrolment",
+          "description": "Primary school enrolment is filed with Ministry of Educational Transformation. Senator Chad Blackman holds educational transformation, the school desk in the current cabinet. Tertiary training is a different minister."
+        },
+        {
+          "name": "Common Entrance query",
+          "description": "Common Entrance query is filed with Ministry of Educational Transformation. Senator Chad Blackman holds educational transformation, the school desk in the current cabinet. Tertiary training is a different minister."
+        },
+        {
+          "name": "Teacher appointment",
+          "description": "Teacher appointment is filed with Ministry of Educational Transformation. Senator Chad Blackman holds educational transformation, the school desk in the current cabinet. Tertiary training is a different minister."
+        }
+      ],
+      "commonIssues": [
+        "The Barbados identification card spelling does not match the Primary school enrolment file, so Ministry of Educational Transformation sends the applicant back.",
+        "Common Entrance query slots in Bridgetown fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Teacher appointment was issued without the stamp Ministry of Educational Transformation requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original Barbados identification card. Ministry of Educational Transformation will not open a Primary school enrolment file from a phone photo alone.",
+        "Keep the stamped receipt for Common Entrance query with the Barbados identification card until Ministry of Educational Transformation marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Primary school enrolment",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Primary school enrolment",
+              "body": "Senator Chad Blackman holds educational transformation, the school desk in the current cabinet. Tertiary training is a different minister. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the Barbados identification card to the form",
+              "body": "The name and number on the Barbados identification card must match the Primary school enrolment form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Primary school enrolment receipt before you leave Bridgetown. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ],
+      "role": "education"
+    },
+    {
+      "slug": "ministry-of-training-and-tertiary-education",
+      "name": "Ministry of Training and Tertiary Education",
+      "description": "Sandra Husbands holds training and tertiary education, separate from the school-transformation ministry.",
+      "icon": "University",
+      "accent": "#1E3A8A",
+      "services": [
+        {
+          "name": "Skills training enrolment",
+          "description": "Skills training enrolment is filed with Ministry of Training and Tertiary Education. Sandra Husbands holds training and tertiary education, separate from the school-transformation ministry."
+        },
+        {
+          "name": "Tertiary admission note",
+          "description": "Tertiary admission note is filed with Ministry of Training and Tertiary Education. Sandra Husbands holds training and tertiary education, separate from the school-transformation ministry."
+        },
+        {
+          "name": "Scholarship query",
+          "description": "Scholarship query is filed with Ministry of Training and Tertiary Education. Sandra Husbands holds training and tertiary education, separate from the school-transformation ministry."
+        }
+      ],
+      "commonIssues": [
+        "The Barbados identification card spelling does not match the Skills training enrolment file, so Ministry of Training and Tertiary Education sends the applicant back.",
+        "Tertiary admission note slots in Bridgetown fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Scholarship query was issued without the stamp Ministry of Training and Tertiary Education requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original Barbados identification card. Ministry of Training and Tertiary Education will not open a Skills training enrolment file from a phone photo alone.",
+        "Keep the stamped receipt for Tertiary admission note with the Barbados identification card until Ministry of Training and Tertiary Education marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Skills training enrolment",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Skills training enrolment",
+              "body": "Sandra Husbands holds training and tertiary education, separate from the school-transformation ministry. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the Barbados identification card to the form",
+              "body": "The name and number on the Barbados identification card must match the Skills training enrolment form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Skills training enrolment receipt before you leave Bridgetown. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-finance",
+      "name": "Ministry of Finance",
+      "description": "Mia Mottley holds finance, with Ryan Straughn as minister in the ministry. The Barbados Revenue Authority is the tax counter.",
+      "icon": "Banknote",
+      "accent": "#B45309",
+      "services": [
+        {
+          "name": "BRA tax return",
+          "description": "BRA tax return is filed with Ministry of Finance. Mia Mottley holds finance, with Ryan Straughn as minister in the ministry. The Barbados Revenue Authority is the tax counter."
+        },
+        {
+          "name": "Customs entry",
+          "description": "Customs entry is filed with Ministry of Finance. Mia Mottley holds finance, with Ryan Straughn as minister in the ministry. The Barbados Revenue Authority is the tax counter."
+        },
+        {
+          "name": "Tax clearance certificate",
+          "description": "Tax clearance certificate is filed with Ministry of Finance. Mia Mottley holds finance, with Ryan Straughn as minister in the ministry. The Barbados Revenue Authority is the tax counter."
+        }
+      ],
+      "commonIssues": [
+        "The Barbados identification card spelling does not match the BRA tax return file, so Ministry of Finance sends the applicant back.",
+        "Customs entry slots in Bridgetown fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Tax clearance certificate was issued without the stamp Ministry of Finance requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original Barbados identification card. Ministry of Finance will not open a BRA tax return file from a phone photo alone.",
+        "Keep the stamped receipt for Customs entry with the Barbados identification card until Ministry of Finance marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File BRA tax return",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for BRA tax return",
+              "body": "Mia Mottley holds finance, with Ryan Straughn as minister in the ministry. The Barbados Revenue Authority is the tax counter. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the Barbados identification card to the form",
+              "body": "The name and number on the Barbados identification card must match the BRA tax return form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the BRA tax return receipt before you leave Bridgetown. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-the-public-service",
+      "name": "Ministry of the Public Service",
+      "description": "Mia Mottley holds the public service. Establishment records and pension papers for civil servants start here.",
+      "icon": "Building2",
+      "accent": "#334155",
+      "services": [
+        {
+          "name": "Public service record",
+          "description": "Public service record is filed with Ministry of the Public Service. Mia Mottley holds the public service. Establishment records and pension papers for civil servants start here."
+        },
+        {
+          "name": "Pension file",
+          "description": "Pension file is filed with Ministry of the Public Service. Mia Mottley holds the public service. Establishment records and pension papers for civil servants start here."
+        },
+        {
+          "name": "Establishment query",
+          "description": "Establishment query is filed with Ministry of the Public Service. Mia Mottley holds the public service. Establishment records and pension papers for civil servants start here."
+        }
+      ],
+      "commonIssues": [
+        "The Barbados identification card spelling does not match the Public service record file, so Ministry of the Public Service sends the applicant back.",
+        "Pension file slots in Bridgetown fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Establishment query was issued without the stamp Ministry of the Public Service requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original Barbados identification card. Ministry of the Public Service will not open a Public service record file from a phone photo alone.",
+        "Keep the stamped receipt for Pension file with the Barbados identification card until Ministry of the Public Service marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Public service record",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Public service record",
+              "body": "Mia Mottley holds the public service. Establishment records and pension papers for civil servants start here. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the Barbados identification card to the form",
+              "body": "The name and number on the Barbados identification card must match the Public service record form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Public service record receipt before you leave Bridgetown. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-transport-and-works",
+      "name": "Ministry of Transport and Works",
+      "description": "Santia Bradshaw, the deputy prime minister, holds transport and works. Residents open the file in Bridgetown and must show the Barbados identification card.",
+      "icon": "Bus",
+      "accent": "#1D4ED8",
+      "services": [
+        {
+          "name": "Barbados Transport Board query",
+          "description": "Barbados Transport Board query is filed with Ministry of Transport and Works. Santia Bradshaw, the deputy prime minister, holds transport and works. Residents open the file in Bridgetown and must show the Barbados identification card."
+        },
+        {
+          "name": "Road report",
+          "description": "Road report is filed with Ministry of Transport and Works. Santia Bradshaw, the deputy prime minister, holds transport and works. Residents open the file in Bridgetown and must show the Barbados identification card."
+        },
+        {
+          "name": "Public works tender",
+          "description": "Public works tender is filed with Ministry of Transport and Works. Santia Bradshaw, the deputy prime minister, holds transport and works. Residents open the file in Bridgetown and must show the Barbados identification card."
+        }
+      ],
+      "commonIssues": [
+        "The Barbados identification card spelling does not match the Barbados Transport Board query file, so Ministry of Transport and Works sends the applicant back.",
+        "Road report slots in Bridgetown fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Public works tender was issued without the stamp Ministry of Transport and Works requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original Barbados identification card. Ministry of Transport and Works will not open a Barbados Transport Board query file from a phone photo alone.",
+        "Keep the stamped receipt for Road report with the Barbados identification card until Ministry of Transport and Works marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Barbados Transport Board query",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Barbados Transport Board query",
+              "body": "Santia Bradshaw, the deputy prime minister, holds transport and works. Residents open the file in Bridgetown and must show the Barbados identification card. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the Barbados identification card to the form",
+              "body": "The name and number on the Barbados identification card must match the Barbados Transport Board query form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Barbados Transport Board query receipt before you leave Bridgetown. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-economic-affairs-and-investment",
+      "name": "Ministry of Economic Affairs and Investment",
+      "description": "Kay McConney holds economic affairs and investment. Residents open the file in Bridgetown and must show the Barbados identification card.",
+      "icon": "Briefcase",
+      "accent": "#9A3412",
+      "services": [
+        {
+          "name": "Investment proposal",
+          "description": "Investment proposal is filed with Ministry of Economic Affairs and Investment. Kay McConney holds economic affairs and investment. Residents open the file in Bridgetown and must show the Barbados identification card."
+        },
+        {
+          "name": "Incentive query",
+          "description": "Incentive query is filed with Ministry of Economic Affairs and Investment. Kay McConney holds economic affairs and investment. Residents open the file in Bridgetown and must show the Barbados identification card."
+        },
+        {
+          "name": "Business facilitation note",
+          "description": "Business facilitation note is filed with Ministry of Economic Affairs and Investment. Kay McConney holds economic affairs and investment. Residents open the file in Bridgetown and must show the Barbados identification card."
+        }
+      ],
+      "commonIssues": [
+        "The Barbados identification card spelling does not match the Investment proposal file, so Ministry of Economic Affairs and Investment sends the applicant back.",
+        "Incentive query slots in Bridgetown fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Business facilitation note was issued without the stamp Ministry of Economic Affairs and Investment requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original Barbados identification card. Ministry of Economic Affairs and Investment will not open a Investment proposal file from a phone photo alone.",
+        "Keep the stamped receipt for Incentive query with the Barbados identification card until Ministry of Economic Affairs and Investment marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Investment proposal",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Investment proposal",
+              "body": "Kay McConney holds economic affairs and investment. Residents open the file in Bridgetown and must show the Barbados identification card. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the Barbados identification card to the form",
+              "body": "The name and number on the Barbados identification card must match the Investment proposal form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Investment proposal receipt before you leave Bridgetown. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-foreign-affairs-and-foreign-trade",
+      "name": "Ministry of Foreign Affairs and Foreign Trade",
+      "description": "Kerrie Symmonds holds foreign affairs and foreign trade, including consular papers.",
+      "icon": "Globe",
+      "accent": "#1E3A8A",
+      "services": [
+        {
+          "name": "Consular registration",
+          "description": "Consular registration is filed with Ministry of Foreign Affairs and Foreign Trade. Kerrie Symmonds holds foreign affairs and foreign trade, including consular papers."
+        },
+        {
+          "name": "Document apostille",
+          "description": "Document apostille is filed with Ministry of Foreign Affairs and Foreign Trade. Kerrie Symmonds holds foreign affairs and foreign trade, including consular papers."
+        },
+        {
+          "name": "Trade agreement query",
+          "description": "Trade agreement query is filed with Ministry of Foreign Affairs and Foreign Trade. Kerrie Symmonds holds foreign affairs and foreign trade, including consular papers."
+        }
+      ],
+      "commonIssues": [
+        "The Barbados identification card spelling does not match the Consular registration file, so Ministry of Foreign Affairs and Foreign Trade sends the applicant back.",
+        "Document apostille slots in Bridgetown fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Trade agreement query was issued without the stamp Ministry of Foreign Affairs and Foreign Trade requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original Barbados identification card. Ministry of Foreign Affairs and Foreign Trade will not open a Consular registration file from a phone photo alone.",
+        "Keep the stamped receipt for Document apostille with the Barbados identification card until Ministry of Foreign Affairs and Foreign Trade marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Consular registration",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Consular registration",
+              "body": "Kerrie Symmonds holds foreign affairs and foreign trade, including consular papers. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the Barbados identification card to the form",
+              "body": "The name and number on the Barbados identification card must match the Consular registration form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Consular registration receipt before you leave Bridgetown. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "office-of-the-attorney-general-and-ministry-of-legal-affairs",
+      "name": "Office of the Attorney General and Ministry of Legal Affairs",
+      "description": "Dale Marshall is attorney general. Police certificates and legal gazettes are this office.",
+      "icon": "Scale",
+      "accent": "#334155",
+      "services": [
+        {
+          "name": "Police certificate of character",
+          "description": "Police certificate of character is filed with Office of the Attorney General and Ministry of Legal Affairs. Dale Marshall is attorney general. Police certificates and legal gazettes are this office."
+        },
+        {
+          "name": "Gazette notice",
+          "description": "Gazette notice is filed with Office of the Attorney General and Ministry of Legal Affairs. Dale Marshall is attorney general. Police certificates and legal gazettes are this office."
+        },
+        {
+          "name": "Legal opinion request",
+          "description": "Legal opinion request is filed with Office of the Attorney General and Ministry of Legal Affairs. Dale Marshall is attorney general. Police certificates and legal gazettes are this office."
+        }
+      ],
+      "commonIssues": [
+        "The Barbados identification card spelling does not match the Police certificate of character file, so Office of the Attorney General and Ministry of Legal Affairs sends the applicant back.",
+        "Gazette notice slots in Bridgetown fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Legal opinion request was issued without the stamp Office of the Attorney General and Ministry of Legal Affairs requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original Barbados identification card. Office of the Attorney General and Ministry of Legal Affairs will not open a Police certificate of character file from a phone photo alone.",
+        "Keep the stamped receipt for Gazette notice with the Barbados identification card until Office of the Attorney General and Ministry of Legal Affairs marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Police certificate of character",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Police certificate of character",
+              "body": "Dale Marshall is attorney general. Police certificates and legal gazettes are this office. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the Barbados identification card to the form",
+              "body": "The name and number on the Barbados identification card must match the Police certificate of character form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Police certificate of character receipt before you leave Bridgetown. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-home-affairs-and-information",
+      "name": "Ministry of Home Affairs and Information",
+      "description": "Wilfred Abrahams holds home affairs and information. Immigration and information files that are not foreign affairs start here.",
+      "icon": "Shield",
+      "accent": "#7F1D1D",
+      "services": [
+        {
+          "name": "Immigration status letter",
+          "description": "Immigration status letter is filed with Ministry of Home Affairs and Information. Wilfred Abrahams holds home affairs and information. Immigration and information files that are not foreign affairs start here."
+        },
+        {
+          "name": "Information licence",
+          "description": "Information licence is filed with Ministry of Home Affairs and Information. Wilfred Abrahams holds home affairs and information. Immigration and information files that are not foreign affairs start here."
+        },
+        {
+          "name": "Home affairs clearance",
+          "description": "Home affairs clearance is filed with Ministry of Home Affairs and Information. Wilfred Abrahams holds home affairs and information. Immigration and information files that are not foreign affairs start here."
+        }
+      ],
+      "commonIssues": [
+        "The Barbados identification card spelling does not match the Immigration status letter file, so Ministry of Home Affairs and Information sends the applicant back.",
+        "Information licence slots in Bridgetown fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Home affairs clearance was issued without the stamp Ministry of Home Affairs and Information requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original Barbados identification card. Ministry of Home Affairs and Information will not open a Immigration status letter file from a phone photo alone.",
+        "Keep the stamped receipt for Information licence with the Barbados identification card until Ministry of Home Affairs and Information marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Immigration status letter",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Immigration status letter",
+              "body": "Wilfred Abrahams holds home affairs and information. Immigration and information files that are not foreign affairs start here. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the Barbados identification card to the form",
+              "body": "The name and number on the Barbados identification card must match the Immigration status letter form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Immigration status letter receipt before you leave Bridgetown. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-agriculture-and-food-and-nutritional-security",
+      "name": "Ministry of Agriculture and Food and Nutritional Security",
+      "description": "Indar Weir holds agriculture and food and nutritional security. Residents open the file in Bridgetown and must show the Barbados identification card.",
+      "icon": "Wheat",
+      "accent": "#3F6212",
+      "services": [
+        {
+          "name": "Farmer registration",
+          "description": "Farmer registration is filed with Ministry of Agriculture and Food and Nutritional Security. Indar Weir holds agriculture and food and nutritional security. Residents open the file in Bridgetown and must show the Barbados identification card."
+        },
+        {
+          "name": "Food import permit",
+          "description": "Food import permit is filed with Ministry of Agriculture and Food and Nutritional Security. Indar Weir holds agriculture and food and nutritional security. Residents open the file in Bridgetown and must show the Barbados identification card."
+        },
+        {
+          "name": "Nutritional security programme note",
+          "description": "Nutritional security programme note is filed with Ministry of Agriculture and Food and Nutritional Security. Indar Weir holds agriculture and food and nutritional security. Residents open the file in Bridgetown and must show the Barbados identification card."
+        }
+      ],
+      "commonIssues": [
+        "The Barbados identification card spelling does not match the Farmer registration file, so Ministry of Agriculture and Food and Nutritional Security sends the applicant back.",
+        "Food import permit slots in Bridgetown fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Nutritional security programme note was issued without the stamp Ministry of Agriculture and Food and Nutritional Security requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original Barbados identification card. Ministry of Agriculture and Food and Nutritional Security will not open a Farmer registration file from a phone photo alone.",
+        "Keep the stamped receipt for Food import permit with the Barbados identification card until Ministry of Agriculture and Food and Nutritional Security marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Farmer registration",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Farmer registration",
+              "body": "Indar Weir holds agriculture and food and nutritional security. Residents open the file in Bridgetown and must show the Barbados identification card. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the Barbados identification card to the form",
+              "body": "The name and number on the Barbados identification card must match the Farmer registration form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Farmer registration receipt before you leave Bridgetown. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-labour-social-security-and-third-sector",
+      "name": "Ministry of Labour, Social Security and Third Sector",
+      "description": "Colin Jordan holds labour, social security, and the third sector. National Insurance is this desk.",
+      "icon": "HandHeart",
+      "accent": "#9D174D",
+      "services": [
+        {
+          "name": "National Insurance claim",
+          "description": "National Insurance claim is filed with Ministry of Labour, Social Security and Third Sector. Colin Jordan holds labour, social security, and the third sector. National Insurance is this desk."
+        },
+        {
+          "name": "Labour complaint",
+          "description": "Labour complaint is filed with Ministry of Labour, Social Security and Third Sector. Colin Jordan holds labour, social security, and the third sector. National Insurance is this desk."
+        },
+        {
+          "name": "Third-sector registration",
+          "description": "Third-sector registration is filed with Ministry of Labour, Social Security and Third Sector. Colin Jordan holds labour, social security, and the third sector. National Insurance is this desk."
+        }
+      ],
+      "commonIssues": [
+        "The Barbados identification card spelling does not match the National Insurance claim file, so Ministry of Labour, Social Security and Third Sector sends the applicant back.",
+        "Labour complaint slots in Bridgetown fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Third-sector registration was issued without the stamp Ministry of Labour, Social Security and Third Sector requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original Barbados identification card. Ministry of Labour, Social Security and Third Sector will not open a National Insurance claim file from a phone photo alone.",
+        "Keep the stamped receipt for Labour complaint with the Barbados identification card until Ministry of Labour, Social Security and Third Sector marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File National Insurance claim",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for National Insurance claim",
+              "body": "Colin Jordan holds labour, social security, and the third sector. National Insurance is this desk. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the Barbados identification card to the form",
+              "body": "The name and number on the Barbados identification card must match the National Insurance claim form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the National Insurance claim receipt before you leave Bridgetown. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-housing-lands-and-maintenance",
+      "name": "Ministry of Housing, Lands and Maintenance",
+      "description": "Dwight Sutherland holds housing, lands, and maintenance. Residents open the file in Bridgetown and must show the Barbados identification card.",
+      "icon": "Home",
+      "accent": "#9F1239",
+      "services": [
+        {
+          "name": "Housing application",
+          "description": "Housing application is filed with Ministry of Housing, Lands and Maintenance. Dwight Sutherland holds housing, lands, and maintenance. Residents open the file in Bridgetown and must show the Barbados identification card."
+        },
+        {
+          "name": "Land title query",
+          "description": "Land title query is filed with Ministry of Housing, Lands and Maintenance. Dwight Sutherland holds housing, lands, and maintenance. Residents open the file in Bridgetown and must show the Barbados identification card."
+        },
+        {
+          "name": "Maintenance report",
+          "description": "Maintenance report is filed with Ministry of Housing, Lands and Maintenance. Dwight Sutherland holds housing, lands, and maintenance. Residents open the file in Bridgetown and must show the Barbados identification card."
+        }
+      ],
+      "commonIssues": [
+        "The Barbados identification card spelling does not match the Housing application file, so Ministry of Housing, Lands and Maintenance sends the applicant back.",
+        "Land title query slots in Bridgetown fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Maintenance report was issued without the stamp Ministry of Housing, Lands and Maintenance requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original Barbados identification card. Ministry of Housing, Lands and Maintenance will not open a Housing application file from a phone photo alone.",
+        "Keep the stamped receipt for Land title query with the Barbados identification card until Ministry of Housing, Lands and Maintenance marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Housing application",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Housing application",
+              "body": "Dwight Sutherland holds housing, lands, and maintenance. Residents open the file in Bridgetown and must show the Barbados identification card. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the Barbados identification card to the form",
+              "body": "The name and number on the Barbados identification card must match the Housing application form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Housing application receipt before you leave Bridgetown. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-energy-and-business",
+      "name": "Ministry of Energy and Business",
+      "description": "Lisa Cummins holds energy and business, one portfolio in the current cabinet. Residents open the file in Bridgetown and must show the Barbados identification card.",
+      "icon": "Zap",
+      "accent": "#A16207",
+      "services": [
+        {
+          "name": "Electricity account query",
+          "description": "Electricity account query is filed with Ministry of Energy and Business. Lisa Cummins holds energy and business, one portfolio in the current cabinet. Residents open the file in Bridgetown and must show the Barbados identification card."
+        },
+        {
+          "name": "Business licence",
+          "description": "Business licence is filed with Ministry of Energy and Business. Lisa Cummins holds energy and business, one portfolio in the current cabinet. Residents open the file in Bridgetown and must show the Barbados identification card."
+        },
+        {
+          "name": "Energy permit",
+          "description": "Energy permit is filed with Ministry of Energy and Business. Lisa Cummins holds energy and business, one portfolio in the current cabinet. Residents open the file in Bridgetown and must show the Barbados identification card."
+        }
+      ],
+      "commonIssues": [
+        "The Barbados identification card spelling does not match the Electricity account query file, so Ministry of Energy and Business sends the applicant back.",
+        "Business licence slots in Bridgetown fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Energy permit was issued without the stamp Ministry of Energy and Business requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original Barbados identification card. Ministry of Energy and Business will not open a Electricity account query file from a phone photo alone.",
+        "Keep the stamped receipt for Business licence with the Barbados identification card until Ministry of Energy and Business marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Electricity account query",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Electricity account query",
+              "body": "Lisa Cummins holds energy and business, one portfolio in the current cabinet. Residents open the file in Bridgetown and must show the Barbados identification card. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the Barbados identification card to the form",
+              "body": "The name and number on the Barbados identification card must match the Electricity account query form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Electricity account query receipt before you leave Bridgetown. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-tourism-and-international-transport",
+      "name": "Ministry of Tourism and International Transport",
+      "description": "Ian Gooding-Edghill holds tourism and international transport together. Residents open the file in Bridgetown and must show the Barbados identification card.",
+      "icon": "Plane",
+      "accent": "#0369A1",
+      "services": [
+        {
+          "name": "Hotel licence",
+          "description": "Hotel licence is filed with Ministry of Tourism and International Transport. Ian Gooding-Edghill holds tourism and international transport together. Residents open the file in Bridgetown and must show the Barbados identification card."
+        },
+        {
+          "name": "Airport pass query",
+          "description": "Airport pass query is filed with Ministry of Tourism and International Transport. Ian Gooding-Edghill holds tourism and international transport together. Residents open the file in Bridgetown and must show the Barbados identification card."
+        },
+        {
+          "name": "Tour operator registration",
+          "description": "Tour operator registration is filed with Ministry of Tourism and International Transport. Ian Gooding-Edghill holds tourism and international transport together. Residents open the file in Bridgetown and must show the Barbados identification card."
+        }
+      ],
+      "commonIssues": [
+        "The Barbados identification card spelling does not match the Hotel licence file, so Ministry of Tourism and International Transport sends the applicant back.",
+        "Airport pass query slots in Bridgetown fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Tour operator registration was issued without the stamp Ministry of Tourism and International Transport requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original Barbados identification card. Ministry of Tourism and International Transport will not open a Hotel licence file from a phone photo alone.",
+        "Keep the stamped receipt for Airport pass query with the Barbados identification card until Ministry of Tourism and International Transport marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Hotel licence",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Hotel licence",
+              "body": "Ian Gooding-Edghill holds tourism and international transport together. Residents open the file in Bridgetown and must show the Barbados identification card. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the Barbados identification card to the form",
+              "body": "The name and number on the Barbados identification card must match the Hotel licence form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Hotel licence receipt before you leave Bridgetown. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-youth-sports-and-community-empowerment",
+      "name": "Ministry of Youth, Sports and Community Empowerment",
+      "description": "Charles McDonald Griffith holds youth, sports, and community empowerment. Residents open the file in Bridgetown and must show the Barbados identification card.",
+      "icon": "Users",
+      "accent": "#166534",
+      "services": [
+        {
+          "name": "Youth programme",
+          "description": "Youth programme is filed with Ministry of Youth, Sports and Community Empowerment. Charles McDonald Griffith holds youth, sports, and community empowerment. Residents open the file in Bridgetown and must show the Barbados identification card."
+        },
+        {
+          "name": "Federation recognition",
+          "description": "Federation recognition is filed with Ministry of Youth, Sports and Community Empowerment. Charles McDonald Griffith holds youth, sports, and community empowerment. Residents open the file in Bridgetown and must show the Barbados identification card."
+        },
+        {
+          "name": "Community grant",
+          "description": "Community grant is filed with Ministry of Youth, Sports and Community Empowerment. Charles McDonald Griffith holds youth, sports, and community empowerment. Residents open the file in Bridgetown and must show the Barbados identification card."
+        }
+      ],
+      "commonIssues": [
+        "The Barbados identification card spelling does not match the Youth programme file, so Ministry of Youth, Sports and Community Empowerment sends the applicant back.",
+        "Federation recognition slots in Bridgetown fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Community grant was issued without the stamp Ministry of Youth, Sports and Community Empowerment requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original Barbados identification card. Ministry of Youth, Sports and Community Empowerment will not open a Youth programme file from a phone photo alone.",
+        "Keep the stamped receipt for Federation recognition with the Barbados identification card until Ministry of Youth, Sports and Community Empowerment marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Youth programme",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Youth programme",
+              "body": "Charles McDonald Griffith holds youth, sports, and community empowerment. Residents open the file in Bridgetown and must show the Barbados identification card. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the Barbados identification card to the form",
+              "body": "The name and number on the Barbados identification card must match the Youth programme form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Youth programme receipt before you leave Bridgetown. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-people-empowerment-and-elder-affairs",
+      "name": "Ministry of People Empowerment and Elder Affairs",
+      "description": "Kirk Humphrey holds people empowerment and elder affairs. Residents open the file in Bridgetown and must show the Barbados identification card.",
+      "icon": "Users",
+      "accent": "#9D174D",
+      "services": [
+        {
+          "name": "Elder care file",
+          "description": "Elder care file is filed with Ministry of People Empowerment and Elder Affairs. Kirk Humphrey holds people empowerment and elder affairs. Residents open the file in Bridgetown and must show the Barbados identification card."
+        },
+        {
+          "name": "Empowerment grant",
+          "description": "Empowerment grant is filed with Ministry of People Empowerment and Elder Affairs. Kirk Humphrey holds people empowerment and elder affairs. Residents open the file in Bridgetown and must show the Barbados identification card."
+        },
+        {
+          "name": "Social support referral",
+          "description": "Social support referral is filed with Ministry of People Empowerment and Elder Affairs. Kirk Humphrey holds people empowerment and elder affairs. Residents open the file in Bridgetown and must show the Barbados identification card."
+        }
+      ],
+      "commonIssues": [
+        "The Barbados identification card spelling does not match the Elder care file file, so Ministry of People Empowerment and Elder Affairs sends the applicant back.",
+        "Empowerment grant slots in Bridgetown fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Social support referral was issued without the stamp Ministry of People Empowerment and Elder Affairs requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original Barbados identification card. Ministry of People Empowerment and Elder Affairs will not open a Elder care file file from a phone photo alone.",
+        "Keep the stamped receipt for Empowerment grant with the Barbados identification card until Ministry of People Empowerment and Elder Affairs marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Elder care file",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Elder care file",
+              "body": "Kirk Humphrey holds people empowerment and elder affairs. Residents open the file in Bridgetown and must show the Barbados identification card. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the Barbados identification card to the form",
+              "body": "The name and number on the Barbados identification card must match the Elder care file form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Elder care file receipt before you leave Bridgetown. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-environment-and-national-beautification-green-and-blue-economy",
+      "name": "Ministry of Environment and National Beautification, Green and Blue Economy",
+      "description": "Adrian Forde holds environment, national beautification, and the green and blue economy.",
+      "icon": "Trees",
+      "accent": "#166534",
+      "services": [
+        {
+          "name": "Environmental permit",
+          "description": "Environmental permit is filed with Ministry of Environment and National Beautification, Green and Blue Economy. Adrian Forde holds environment, national beautification, and the green and blue economy."
+        },
+        {
+          "name": "Beautification complaint",
+          "description": "Beautification complaint is filed with Ministry of Environment and National Beautification, Green and Blue Economy. Adrian Forde holds environment, national beautification, and the green and blue economy."
+        },
+        {
+          "name": "Blue economy project query",
+          "description": "Blue economy project query is filed with Ministry of Environment and National Beautification, Green and Blue Economy. Adrian Forde holds environment, national beautification, and the green and blue economy."
+        }
+      ],
+      "commonIssues": [
+        "The Barbados identification card spelling does not match the Environmental permit file, so Ministry of Environment and National Beautification, Green and Blue Economy sends the applicant back.",
+        "Beautification complaint slots in Bridgetown fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Blue economy project query was issued without the stamp Ministry of Environment and National Beautification, Green and Blue Economy requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original Barbados identification card. Ministry of Environment and National Beautification, Green and Blue Economy will not open a Environmental permit file from a phone photo alone.",
+        "Keep the stamped receipt for Beautification complaint with the Barbados identification card until Ministry of Environment and National Beautification, Green and Blue Economy marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Environmental permit",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Environmental permit",
+              "body": "Adrian Forde holds environment, national beautification, and the green and blue economy. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the Barbados identification card to the form",
+              "body": "The name and number on the Barbados identification card must match the Environmental permit form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Environmental permit receipt before you leave Bridgetown. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-industry-innovation-science-and-technology",
+      "name": "Ministry of Industry, Innovation, Science and Technology",
+      "description": "Jonathan Reid holds industry, innovation, science, and technology. Residents open the file in Bridgetown and must show the Barbados identification card.",
+      "icon": "Factory",
+      "accent": "#6D28D9",
+      "services": [
+        {
+          "name": "Factory licence",
+          "description": "Factory licence is filed with Ministry of Industry, Innovation, Science and Technology. Jonathan Reid holds industry, innovation, science, and technology. Residents open the file in Bridgetown and must show the Barbados identification card."
+        },
+        {
+          "name": "Innovation grant",
+          "description": "Innovation grant is filed with Ministry of Industry, Innovation, Science and Technology. Jonathan Reid holds industry, innovation, science, and technology. Residents open the file in Bridgetown and must show the Barbados identification card."
+        },
+        {
+          "name": "Technology permit",
+          "description": "Technology permit is filed with Ministry of Industry, Innovation, Science and Technology. Jonathan Reid holds industry, innovation, science, and technology. Residents open the file in Bridgetown and must show the Barbados identification card."
+        }
+      ],
+      "commonIssues": [
+        "The Barbados identification card spelling does not match the Factory licence file, so Ministry of Industry, Innovation, Science and Technology sends the applicant back.",
+        "Innovation grant slots in Bridgetown fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Technology permit was issued without the stamp Ministry of Industry, Innovation, Science and Technology requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original Barbados identification card. Ministry of Industry, Innovation, Science and Technology will not open a Factory licence file from a phone photo alone.",
+        "Keep the stamped receipt for Innovation grant with the Barbados identification card until Ministry of Industry, Innovation, Science and Technology marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Factory licence",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Factory licence",
+              "body": "Jonathan Reid holds industry, innovation, science, and technology. Residents open the file in Bridgetown and must show the Barbados identification card. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the Barbados identification card to the form",
+              "body": "The name and number on the Barbados identification card must match the Factory licence form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Factory licence receipt before you leave Bridgetown. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
